@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Terms of Service — PregnancyOS</title>
+  <meta name="description" content="Terms of Service for PregnancyOS by Pixelsynaptic Labs (com.swapnil.pixelsynapticlabs.pregnancyos).">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #FFF9F5;
+      --surface: #FFFFFF;
+      --surface-warn: #FFF1EC;
+      --border-warn: #F0C4B4;
+      --surface-lavender: #F3EFFA;
+      --text: #3A2E2A;
+      --muted: #6F5E57;
+      --accent: #D97D54;
+      --accent-dark: #B55E39;
+      --border: #EEDFD4;
+      --shadow: 0 8px 28px rgba(58, 46, 42, 0.06);
+      --radius: 18px;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: 'Outfit', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+    header {
+      background: linear-gradient(135deg, #FDEEE4 0%, #F5EFFB 100%);
+      border-bottom: 1px solid var(--border);
+      padding: 2.5rem 1.25rem 2rem;
+    }
+    .container {
+      max-width: 820px;
+      margin: 0 auto;
+    }
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+      margin-bottom: 1.5rem;
+    }
+    nav a {
+      text-decoration: none;
+      color: var(--text);
+      font-weight: 500;
+      font-size: 0.9rem;
+      padding: 0.45rem 0.9rem;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.78);
+      border: 1px solid var(--border);
+      transition: background 0.15s ease, color 0.15s ease;
+    }
+    nav a:hover, nav a.active {
+      background: var(--accent);
+      color: #FFFFFF;
+      border-color: var(--accent);
+    }
+    .eyebrow {
+      display: inline-block;
+      font-size: 0.8rem;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--accent-dark);
+      margin-bottom: 0.4rem;
+    }
+    h1 {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: clamp(1.9rem, 4vw, 2.5rem);
+      margin: 0 0 0.6rem;
+      line-height: 1.2;
+    }
+    .meta {
+      color: var(--muted);
+      font-size: 0.95rem;
+      margin: 0;
+    }
+    main {
+      padding: 2rem 1.25rem 3.5rem;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.5rem 1.6rem;
+      margin-bottom: 1.25rem;
+      box-shadow: var(--shadow);
+    }
+    .medical-banner {
+      background: var(--surface-warn);
+      border: 2px solid var(--border-warn);
+      border-radius: var(--radius);
+      padding: 1.4rem 1.6rem;
+      margin-bottom: 1.25rem;
+      box-shadow: var(--shadow);
+    }
+    .medical-banner h2 {
+      color: #9C3A20;
+    }
+    .callout {
+      background: var(--surface-lavender);
+      border: 1px solid #DDD4EE;
+      border-radius: 14px;
+      padding: 1rem 1.2rem;
+      margin-top: 0.75rem;
+    }
+    h2 {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 1.38rem;
+      margin: 0 0 0.7rem;
+    }
+    p { margin: 0.5rem 0 0.85rem; }
+    ul {
+      margin: 0.4rem 0 0.9rem;
+      padding-left: 1.3rem;
+    }
+    li { margin-bottom: 0.4rem; }
+    a {
+      color: var(--accent-dark);
+      text-decoration: underline;
+      text-underline-offset: 2px;
+    }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 0.88em;
+      background: #F7EFE9;
+      padding: 0.15rem 0.4rem;
+      border-radius: 6px;
+      word-break: break-word;
+    }
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 1.75rem 1.25rem 2.5rem;
+      color: var(--muted);
+      font-size: 0.9rem;
+      text-align: center;
+    }
+    @media (max-width: 600px) {
+      .card, .medical-banner { padding: 1.2rem 1.15rem; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <nav aria-label="Legal navigation">
+        <a href="privacy-policy.html">Privacy Policy</a>
+        <a href="terms.html" class="active">Terms of Service</a>
+        <a href="data-deletion.html">Data Deletion</a>
+      </nav>
+      <span class="eyebrow">Pixelsynaptic Labs &bull; PregnancyOS</span>
+      <h1>Terms of Service</h1>
+      <p class="meta">
+        <strong>Last updated:</strong> December 24, 2026 &nbsp;|&nbsp;
+        <strong>App ID:</strong> <code>com.swapnil.pixelsynapticlabs.pregnancyos</code>
+      </p>
+    </div>
+  </header>
+
+  <main>
+    <div class="container">
+      <section class="medical-banner" role="alert">
+        <h2>Important Medical Disclaimer</h2>
+        <p><strong>PREGNANCYOS DOES NOT PROVIDE MEDICAL ADVICE, DIAGNOSIS, OR TREATMENT.</strong></p>
+        <p>
+          All content, trackers, kick counters, contraction timers, gestational/corrected-age calculators, articles, and tools in PregnancyOS are for
+          <strong>informational and educational purposes only</strong>. They are not a substitute for professional medical judgment or care.
+        </p>
+        <ul>
+          <li>Always consult your physician, midwife, OB-GYN, pediatrician, or qualified healthcare provider with any questions about your health, pregnancy, or baby.</li>
+          <li>Never disregard professional medical advice or delay seeking care because of information displayed in this app.</li>
+          <li>If you believe you are experiencing a medical emergency (such as decreased fetal movement, severe pain, bleeding, or preterm labor signs), <strong>call your doctor or local emergency services immediately</strong>.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>1. Acceptance of Terms</h2>
+        <p>
+          By downloading, accessing, or using the <strong>PregnancyOS</strong> mobile application (<code>com.swapnil.pixelsynapticlabs.pregnancyos</code>),
+          operated by <strong>Pixelsynaptic Labs</strong> ("we," "our," or "us"), you agree to be bound by these Terms of Service and our
+          <a href="privacy-policy.html">Privacy Policy</a>. If you do not agree, please do not use the Service.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>2. Local-First Data &amp; Optional Partner Sync</h2>
+        <ul>
+          <li><strong>Ownership:</strong> You retain full ownership of all personal entries, health logs, receipts, and documents you enter into PregnancyOS.</li>
+          <li><strong>Local Storage:</strong> Primary data storage resides locally on your device. You are responsible for maintaining the physical security, OS updates, and screen lock of your device.</li>
+          <li><strong>Optional Cloud Sync (Cloud Firestore):</strong> If you enable Partner Sync, your data is authenticated via Firebase Authentication and uploaded in <strong>encrypted form</strong> to Google Cloud Firestore under your nest identifier. We do not store or access your plaintext health data.</li>
+          <li><strong>Account Deletion:</strong> You may permanently delete your account and associated data at any time inside the app or by following our <a href="data-deletion.html">Data Deletion Instructions</a>.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>3. Encryption &amp; Pairing Code Responsibility</h2>
+        <div class="callout">
+          <strong>Zero-Knowledge Key Warning:</strong> Your Partner Sync <strong>pairing code</strong> (and secret key segment) is used to encrypt and decrypt your synced data on-device.
+          It is <strong>never stored in plaintext on our servers</strong>.
+        </div>
+        <ul>
+          <li><strong>Safekeeping:</strong> You are solely responsible for keeping your pairing code secure and sharing it only with trusted partners.</li>
+          <li><strong>Unrecoverable Loss:</strong> If you lose both your device and your pairing code, <strong>your encrypted cloud data cannot be recovered</strong>. Pixelsynaptic Labs cannot reset or bypass your encryption key.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>4. Subscriptions, One-Time Purchases &amp; Play Billing</h2>
+        <p>
+          PregnancyOS offers optional paid features ("Premium") via <strong>Google Play Billing</strong> (including lifetime/one-time purchases and any future subscriptions offered in the Play Store).
+        </p>
+        <ul>
+          <li><strong>Billing &amp; Management:</strong> Payments, renewals (if applicable), and purchase restoration are managed directly by Google Play under Google Play's Terms of Service.</li>
+          <li><strong>Cancellations:</strong> For any recurring subscription plan, you must cancel through your <em>Google Play Store &gt; Payments &amp; subscriptions</em> settings. Uninstalling the app does not cancel a subscription.</li>
+          <li><strong>Refunds:</strong> Refund requests are handled exclusively by Google Play in accordance with their refund policies.</li>
+          <li><strong>Pricing Changes:</strong> We may update pricing or promotional offers (such as launch specials) for future purchases at any time.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>5. Acceptable Use</h2>
+        <p>You agree not to:</p>
+        <ul>
+          <li>Attempt to bypass, reverse-engineer, or disrupt Firebase authentication, Cloud Firestore security rules, encryption mechanisms, or in-app billing checks.</li>
+          <li>Access another user's sync nest without their explicit consent and pairing code.</li>
+          <li>Use the Service for any unlawful purpose or to harass, abuse, or harm another person.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>6. Intellectual Property</h2>
+        <p>
+          The PregnancyOS application, including its design system, visual assets, original copy, code, graphics, trademarks, and branding
+          (excluding user-provided content), is the exclusive property of <strong>Pixelsynaptic Labs</strong> and its licensors and is protected by applicable intellectual property laws.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>7. Third-Party Services &amp; Links</h2>
+        <p>
+          PregnancyOS integrates with third-party services such as Google Firebase (Auth &amp; Cloud Firestore), Google AdMob / UMP, Google ML Kit, and Google Play Billing,
+          and may contain links to external resources. Pixelsynaptic Labs is not responsible for the availability, content, or privacy practices of third-party websites or services.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>8. Disclaimer of Warranties &amp; Limitation of Liability</h2>
+        <p>
+          The Service is provided on an <strong>"AS IS"</strong> and <strong>"AS AVAILABLE"</strong> basis without warranties of any kind, whether express or implied,
+          including merchantability, fitness for a particular purpose, or uninterrupted error-free operation.
+        </p>
+        <p>
+          To the maximum extent permitted by applicable law, Pixelsynaptic Labs and its founders, employees, and affiliates shall not be liable for any indirect, incidental,
+          special, consequential, or punitive damages—including loss of data, device failure, missed reminders, or health outcomes—arising from or related to your use of
+          or inability to use PregnancyOS.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>9. Changes to These Terms</h2>
+        <p>
+          We may revise these Terms from time to time. Material updates will be reflected on this page with an updated "Last updated" date.
+          Continued use of PregnancyOS after changes become effective constitutes acceptance of the revised Terms.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>10. Contact Us</h2>
+        <p>If you have questions about these Terms of Service, please contact us:</p>
+        <ul>
+          <li><strong>Developer:</strong> Pixelsynaptic Labs</li>
+          <li><strong>App Package:</strong> <code>com.swapnil.pixelsynapticlabs.pregnancyos</code></li>
+          <li><strong>Email:</strong> <a href="mailto:swapnildamate419@gmail.com">swapnildamate419@gmail.com</a></li>
+        </ul>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container">
+      &copy; 2026 Pixelsynaptic Labs &bull; PregnancyOS &bull;
+      <a href="privacy-policy.html">Privacy Policy</a> &bull;
+      <a href="terms.html">Terms of Service</a> &bull;
+      <a href="data-deletion.html">Data Deletion</a>
+    </div>
+  </footer>
+</body>
+</html>
