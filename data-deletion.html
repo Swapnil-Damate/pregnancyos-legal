@@ -211,7 +211,7 @@
       <span class="eyebrow">Pixelsynaptic Labs &bull; PregnancyOS</span>
       <h1>Account &amp; Data Deletion</h1>
       <p class="meta">
-        <strong>Last updated:</strong> December 24, 2026 &nbsp;|&nbsp;
+        <strong>Last updated:</strong> December 26, 2026 (PI 3 Draft — published at v1.3.0+33 release) &nbsp;|&nbsp;
         <strong>App ID:</strong> <code>com.swapnil.pixelsynapticlabs.pregnancyos</code>
       </p>
     </div>
@@ -251,8 +251,8 @@
             All Vault encryption keys and stored Partner Sync pairing codes inside platform secure storage (Android Keystore / iOS Keychain).
           </li>
           <li>
-            <strong>Cloud Firestore Nest</strong>
-            If you are the nest owner, your encrypted <code>nests/{nestId}</code> document is permanently deleted from Google Cloud Firestore. (If you are a paired Partner, your local link is removed without deleting the owner's nest.)
+            <strong>Cloud Firestore Nest &amp; Family Circle Views</strong>
+            If you are the nest owner, your encrypted <code>nests/{nestId}</code> document, subcollections (<code>signals</code>, <code>shared_items</code>), and all role-scoped Family Circle <code>views/{roleViewId}</code> documents are permanently deleted from Google Cloud Firestore. (If you are a paired Partner or caregiver, only your local link is removed without deleting the owner's nest.)
           </li>
           <li>
             <strong>Firebase Auth Account</strong>
